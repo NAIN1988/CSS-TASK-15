@@ -1,0 +1,77 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+body {
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/008/888/451/small/horizontal-view-of-asphalt-road-with-bike-lense-background-of-trees-and-green-grass-with-puddle-and-mountain-under-the-blue-sky-vector.jpg);
+    background-repeat: repeat-x;
+    background-clip: border-box;
+    background-size: auto 100%;
+    animation: bg 0.2s linear infinite;
+}
+
+@keyframes bg {
+    from {
+        background-position-x: 0;
+    }
+
+    to {
+        background-position-x: -500px;
+    }
+}
+
+
+.car-container {
+    height: 100vh;
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+}
+
+#car {
+    width: 30vw;
+    margin-bottom: 10vh;
+}
+
+.tyres {
+    position: fixed;
+    right: 35vw;
+    bottom: 13vh;
+    width: 100vw;
+    height: 100px;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 40.1vw;
+    padding-right: 38.6vw;
+}
+
+.tyre1,
+.tyre2 {
+
+    width: 4vw;
+    height: 4vw;
+    animation: rotate 0.5s linear infinite;
+}
+
+
+
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
